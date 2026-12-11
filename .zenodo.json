@@ -1,0 +1,16 @@
+{
+  "title": "ICassigner",
+  "description": "Source-only maintenance release of ICassigner.",
+  "upload_type": "software",
+  "version": "0.1.1",
+  "license": "GPL-3.0-only",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "orcid": "0000-0001-6376-5121"
+    },
+    {
+      "name": "Mourkas, Evangelos"
+    }
+  ]
+}
